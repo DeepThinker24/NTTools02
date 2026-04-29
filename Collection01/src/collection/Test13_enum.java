@@ -1,0 +1,15 @@
+package collection;
+
+public class Test13_enum {
+	public static void main(String[] args) {
+		Course[] courses = Course.values();
+		System.out.println("==================================");
+		System.out.println("S.No\tCourse Name\t Fee");
+		System.out.println("==================================");
+		
+		for(Course course:courses) {
+			System.out.println("    "+ (course.ordinal()+1 )+"\t \t"+course.name()+"\t\t\t\t"+course.fee());
+		}
+		System.out.println("==================================");
+	}
+}
